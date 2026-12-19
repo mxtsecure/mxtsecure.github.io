@@ -1,0 +1,46 @@
+---
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <meta name="description" content="{{ page.excerpt | escape }}">
+    <link rel="icon" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+  </head>
+  <body id="about-me">
+    <header>
+      <nav class="container" aria-label="Main">
+        {% for link in site.data.navigation.main %}
+        <a href="{{ link.url | remove_first: '/' }}">{% if link.title == 'Academic Services' %}<span>Academic </span>Services{% else %}{{ link.title }}{% endif %}</a>
+        {% endfor %}
+      </nav>
+    </header>
+    <main class="container">
+      {% assign author = site.author %}
+      <aside class="profile" aria-label="Profile" itemscope itemtype="https://schema.org/Person">
+        <img class="portrait" src="{{ author.avatar | relative_url }}" alt="{{ author.name }}" itemprop="image" width="148" height="148">
+        <div>
+          <h1 itemprop="name">{{ author.name }}</h1>
+          <p>{{ author.bio | escape | replace: ' at ', '<br>' }}</p>
+          <p class="location">{{ author.location }}</p>
+        </div>
+        <ul class="contacts">
+          <li><a href="mailto:{{ author.email }}" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a></li>
+          <li><a href="{{ author.googlescholar }}" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Google Scholar</span></a></li>
+          <li><a href="https://github.com/{{ author.github }}" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a></li>
+          <li><a href="{{ author.dblp }}" aria-label="DBLP"><i class="ai ai-dblp" aria-hidden="true"></i><span>DBLP</span></a></li>
+          <li><a href="{{ author.researchgate }}" aria-label="ResearchGate"><i class="fab fa-researchgate" aria-hidden="true"></i><span>ResearchGate</span></a></li>
+        </ul>
+      </aside>
+      <div class="content">
+        {{ content }}
+      </div>
+    </main>
+    {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+  </body>
+</html>

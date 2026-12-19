@@ -1,0 +1,116 @@
+# Each year lists accepted papers first, followed by optional preprints.
+# In author lists, * denotes equal contribution and ✉ a corresponding author.
+- year: 2027
+  papers:
+    - id: "triagefuzz"
+      title: "Not All Tokens Are Created Equal: Query-Efficient Jailbreak Fuzzing for LLMs"
+      authors: "Wenyu Chen*, Xiangtao Meng*, Chuanchao Zang, Li Wang, Xinyu Gao, Jianing Wang, Yingkai Dong, Peng Zhan, Zheng Li, Shanqing Guo"
+      venue: "USENIX Security 2027 (Cycle 1)"
+      url: "https://arxiv.org/abs/2603.23269"
+      image: "/images/triagefuzz.png"
+      alt: "TriageFuzz method overview"
+
+    - id: "initanchor"
+      title: "Understanding and Exploiting Initialization Anchoring Weakness in Feedback-Based Agent Planning"
+      authors: "Chuanchao Zang, Jianing Wang, Wenyu Chen, Xiangtao Meng, Li Wang, Xinyu Gao, Peng Zhan, Zheng Li, Shanqing Guo"
+      venue: "USENIX Security 2027 (Cycle 1)"
+      url: "https://arxiv.org/abs/2609.29697"
+      image: "https://arxiv.org/html/2609.29697v1/weakness.png"
+      alt: "Initialization anchoring weakness in feedback-based agent planning"
+
+    - id: "defenses-at-odds"
+      title: "Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models"
+      authors: "Xiangtao Meng, Wenyu Chen, Chuanchao Zang, Xinyu Gao, Jianing Wang, Li Wang, Zheng Li, Shanqing Guo"
+      venue: "ICLR 2027"
+      url: "https://arxiv.org/abs/2605.14514"
+      image: "https://arxiv.org/html/2605.14514v1/method.png"
+      alt: "ConflictEval evaluation framework"
+
+- year: 2026
+  papers:
+    - id: "safepatch"
+      title: "Beyond the Safety Tax: Mitigating Unsafe Text-to-Image Generation via External Safety Rectification"
+      authors: "Xiangtao Meng, Yingkai Dong, Ning Yu, Li Wang, Zheng Li✉, Shanqing Guo✉"
+      venue: "Findings of ACL 2026"
+      url: "https://arxiv.org/abs/2508.21099"
+      image: "/images/safepatch.png"
+      alt: "SafePatch method overview"
+
+  preprints:
+    - title: "ChronoPatch: Black-Box Energy-Latency Attacks on Vision-Language Models"
+      authors: "Jiawei Xing, Li Wang, Xiangtao Meng, Chuanchao Zang, Rui Wen, Zheng Li"
+      url: "https://arxiv.org/abs/2611.26117"
+
+    - title: "SceneJail: Exploiting Video Scenario Context to Jailbreak Multimodal LLMs"
+      authors: "Wenyu Chen, Li Wang, Chuanchao Zang, Xiangtao Meng, Xinyu Gao, Jianing Wang, Zheng Li, Shanqing Guo"
+      url: "https://arxiv.org/abs/2609.38899"
+
+    - title: "Transferable End-to-End Optimization for Indirect Long-Term Memory Poisoning in LLM Agents"
+      authors: "Chuanchao Zang, Jianing Wang, Wenyu Chen, Xiangtao Meng, Li Wang, Xinyu Gao, Zheng Li, Shanqing Guo"
+      url: "https://arxiv.org/abs/2609.00523"
+
+    - title: "Extracting Knowledge from Tools in LLM Agents"
+      authors: "Chuanchao Zang, Jianing Wang, Wenyu Chen, Xiangtao Meng, Li Wang, Xinyu Gao, Yingkai Dong, Zheng Li, Shanqing Guo"
+      url: "https://arxiv.org/abs/2608.30288"
+
+    - title: "Understanding Stage-Wise Utility-Risk Trade-offs in LLM Agent Memory"
+      authors: "Chuanchao Zang, Zijian Cao, Xiangtao Meng, Jianing Wang, Wenyu Chen, Xinyu Gao, Li Wang, Zheng Li, Shanqing Guo"
+      url: "https://arxiv.org/abs/2608.30177"
+
+    - title: "Isolated but Exposed: Persistence-Based Memory Extraction Attack on LLM Agents"
+      authors: "Xinyu Gao, Wenyu Chen, Xiangtao Meng, Li Wang, Chuanchao Zang, Jianing Wang, Zheng Li, Shanqing Guo"
+      url: "https://arxiv.org/abs/2607.23444"
+
+- year: 2025
+  papers:
+    - id: "errortrace"
+      title: "ErrorTrace: A Black-Box Traceability Mechanism Based on Model Family Error Space"
+      authors: "Chuanchao Zang, Xiangtao Meng, Wenyu Chen, Tianshuo Cong, Zha Yaxing, Dong Qi, Zheng Li, Shanqing Guo"
+      venue: "NeurIPS 2025 (Spotlight)"
+      url: "https://neurips.cc/virtual/2025/loc/san-diego/poster/120038"
+      image: "/images/errortrace.png"
+      alt: "ErrorTrace framework overview"
+
+    - id: "dcmi"
+      title: "DCMI: A Differential Calibration Membership Inference Attack Against Retrieval-Augmented Generation"
+      authors: "Xinyu Gao, Xiangtao Meng✉, Yingkai Dong, Zheng Li✉, Shanqing Guo✉"
+      venue: "ACM CCS 2025"
+      url: "https://arxiv.org/abs/2509.06026"
+      image: "/images/dcmi.png"
+      alt: "DCMI attack overview"
+
+    - id: "fuzz-testing"
+      title: "Fuzz-testing meets LLM-based agents: An automated and efficient framework for jailbreaking text-to-image generation models"
+      authors: "Yingkai Dong, Xiangtao Meng, Ning Yu, Li Wang, Zheng Li✉, Shanqing Guo✉"
+      venue: "IEEE S&P 2025"
+      url: "https://arxiv.org/abs/2408.00523"
+      image: "/images/fuzz.png"
+      alt: "Agent-based text-to-image jailbreak fuzzing framework"
+
+  preprints:
+    - title: "One Risk Down, Another Up: Cross-Risk Interactions Induced by LLM Defenses"
+      authors: "Xiangtao Meng, Tianshuo Cong, Li Wang, Wenyu Chen, Zheng Li✉, Shanqing Guo✉, Xiaoyun Wang✉"
+      url: "https://arxiv.org/abs/2510.07968"
+
+    - title: "Intervention-Induced Distributional Responses for Open-World AI-Generated Image Detection"
+      authors: "Li Wang, Wenyu Chen, Xiangtao Meng, Zheng Li, Shanqing Guo"
+      url: "https://arxiv.org/abs/2502.10803"
+
+- year: 2024
+  papers:
+    - id: "ava"
+      title: "AVA: Inconspicuous Attribute Variation-based Adversarial Attack bypassing DeepFake Detection"
+      authors: "Xiangtao Meng, Li Wang, Shanqing Guo✉, Lei Ju, Qingchuan Zhao"
+      venue: "IEEE S&P 2024"
+      url: "https://arxiv.org/abs/2312.08675"
+      image: "/images/ava.png"
+      alt: "AVA adversarial attack overview"
+      code: "https://github.com/AnonymousUserA/AVA"
+
+    - id: "deepfaker"
+      title: "DEEPFAKER: A Unified Evaluation Platform for Facial Deepfake and Detection Models"
+      authors: "Li Wang, Xiangtao Meng, Dan Li, Xuhong Zhang, Shouling Ji, Shanqing Guo✉"
+      venue: "ACM TOPS 2024"
+      url: "https://dl.acm.org/doi/10.1145/3634914"
+      image: "/images/deepfaker.png"
+      alt: "DeepFaker evaluation platform overview"
