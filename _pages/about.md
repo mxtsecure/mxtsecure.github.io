@@ -5,6 +5,8 @@ excerpt: "Xiangtao Meng, Ph.D. student at Shandong University. Research on AI se
 redirect_from:
   - /about/
   - /about.html
+  - /mengxiangtao.github.io/about/
+  - /mengxiangtao.github.io/about.html
 ---
 
 {% assign guo = "https://scholar.google.com/citations?user=zsoQa0cAAAAJ&hl=en" %}

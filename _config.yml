@@ -8,9 +8,9 @@
 # Site Settings
 title                    : "Xiangtao Meng's Homepage"
 description              : "AI Safety & Security"
-baseurl                  : "/mengxiangtao.github.io"
+baseurl                  : ""
 url                      : "https://mxtsecure.github.io"
-repository               : "mxtsecure/mengxiangtao.github.io"
+repository               : "mxtsecure/mxtsecure.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
