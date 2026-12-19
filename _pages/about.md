@@ -48,7 +48,7 @@ Based in Qingdao, China. I am a Ph.D. student at the School of Cyber Science and
   </div>
   <div class="news-item">
     <time class="news-date" datetime="2026-12">2026.12</time>
-    <div class="news-content"><span class="news-tag news-tag--publication">Publication</span><strong>Defenses at Odds</strong> was accepted to ICLR 2027 (Cycle 1).</div>
+    <div class="news-content"><span class="news-tag news-tag--publication">Publication</span><strong>Defenses at Odds</strong> was accepted to ICLR 2027.</div>
   </div>
   <div class="news-item news-item--featured">
     <time class="news-date" datetime="2026-08">2026.08</time>
@@ -142,7 +142,7 @@ Chuanchao Zang, Jianing Wang, Wenyu Chen, **Xiangtao Meng**, Li Wang, Xinyu Gao,
 
 **Xiangtao Meng**, Wenyu Chen, Chuanchao Zang, Xinyu Gao, Jianing Wang, Li Wang, Zheng Li, Shanqing Guo
 
-**ICLR 2027 (Cycle 1)** · LLM Defense Conflicts
+**ICLR 2027** · LLM Defense Conflicts
 
 [**Paper**](https://arxiv.org/abs/2605.14514)
 - Measuring, explaining, and mitigating conflicts between sequentially deployed LLM defenses.
