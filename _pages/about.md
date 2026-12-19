@@ -42,6 +42,14 @@ Based in Qingdao, China. I am a Ph.D. student at the School of Cyber Science and
 # 🔥 News
 
 <div class="news-list" aria-label="Latest news">
+  <div class="news-item">
+    <time class="news-date" datetime="2026-12">2026.12</time>
+    <div class="news-content"><span class="news-tag news-tag--publication">Publication</span><strong>Not All Tokens Are Created Equal</strong> and <strong>Understanding and Exploiting Initialization Anchoring Weakness</strong> were accepted to USENIX Security 2027 (Cycle 1).</div>
+  </div>
+  <div class="news-item">
+    <time class="news-date" datetime="2026-12">2026.12</time>
+    <div class="news-content"><span class="news-tag news-tag--publication">Publication</span><strong>Defenses at Odds</strong> was accepted to ICLR 2027 (Cycle 1).</div>
+  </div>
   <div class="news-item news-item--featured">
     <time class="news-date" datetime="2026-08">2026.08</time>
     <div class="news-content"><span class="news-tag news-tag--service">Service</span>I will serve on the Program Committee for <a href="https://www.usenix.org/conference/usenixsecurity27"><strong>USENIX Security '27</strong></a>.</div>
@@ -51,16 +59,8 @@ Based in Qingdao, China. I am a Ph.D. student at the School of Cyber Science and
     <div class="news-content"><span class="news-tag news-tag--publication">Publication</span>Our paper <strong>Beyond the Safety Tax</strong> was accepted to the Findings of ACL 2026.</div>
   </div>
   <div class="news-item">
-    <time class="news-date" datetime="2026-03">2026.03</time>
-    <div class="news-content"><span class="news-tag news-tag--preprint">Preprint</span><a href="https://arxiv.org/abs/2603.23269"><strong>Not All Tokens Are Created Equal</strong></a>: query-efficient jailbreak fuzzing for LLMs.</div>
-  </div>
-  <div class="news-item">
     <time class="news-date" datetime="2025-11">2025.11</time>
     <div class="news-content"><span class="news-tag news-tag--media">Media</span><a href="https://wap.mittrchina.com/news/detail/15426"><strong>MIT Technology Review China</strong></a> featured our text-to-image safety defense study.</div>
-  </div>
-  <div class="news-item">
-    <time class="news-date" datetime="2025-10">2025.10</time>
-    <div class="news-content"><span class="news-tag news-tag--preprint">Preprint</span><a href="https://arxiv.org/abs/2510.07968"><strong>From Defender to Devil?</strong></a> investigates unintended risk interactions induced by LLM defenses.</div>
   </div>
   <div class="news-item">
     <time class="news-date" datetime="2025-09">2025.09</time>
@@ -96,13 +96,61 @@ Based in Qingdao, China. I am a Ph.D. student at the School of Cyber Science and
 # 👔 Academic Services
 - *2027*, Program Committee Member for [**USENIX Security '27**](https://www.usenix.org/conference/usenixsecurity27)
 - *2027*, Reviewer for **ICLR 2027**
+- *2027*, Reviewer for **WWW 2027**
+- *2027*, Reviewer for **CVPR 2027**
 - *2025*, Reviewer for **IEEE Transactions on Information Forensics and Security (TIFS)**
 
 
 <span class='anchor' id='publications'></span>
 
-# 📝 Publications 
+# 📝 Publications
+
+## 2027
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">USENIX Security 2027</div><img src="{{ '/images/triagefuzz.png' | relative_url }}" alt="TriageFuzz method overview" width="100%" loading="lazy" decoding="async"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Not All Tokens Are Created Equal: Query-Efficient Jailbreak Fuzzing for LLMs](https://arxiv.org/abs/2603.23269)
+
+**Wenyu Chen**\*, **Xiangtao Meng**\*, Chuanchao Zang, Li Wang, Xinyu Gao, Jianing Wang, Yingkai Dong, Peng Zhan, Zheng Li, Shanqing Guo
+
+**USENIX Security 2027 (Cycle 1)**
+
+[**Paper**](https://arxiv.org/abs/2603.23269)
+- Evaluating LLM safety through query-efficient jailbreak testing.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">USENIX Security 2027</div><img src="https://arxiv.org/html/2609.29697v1/weakness.png" alt="Initialization anchoring weakness in feedback-based agent planning" width="100%" loading="lazy" decoding="async"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Understanding and Exploiting Initialization Anchoring Weakness in Feedback-Based Agent Planning](https://arxiv.org/abs/2609.29697)
+
+Chuanchao Zang, Jianing Wang, Wenyu Chen, **Xiangtao Meng**, Li Wang, Xinyu Gao, Peng Zhan, Zheng Li, Shanqing Guo
+
+**USENIX Security 2027 (Cycle 1)** · InitAnchor · Agent Planning Security
+
+[**Paper**](https://arxiv.org/abs/2609.29697)
+- Analyzing early-round anchoring weaknesses in feedback-based agent planning.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src="https://arxiv.org/html/2605.14514v1/method.png" alt="ConflictEval evaluation framework" width="100%" loading="lazy" decoding="async"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models](https://arxiv.org/abs/2605.14514)
+
+**Xiangtao Meng**, Wenyu Chen, Chuanchao Zang, Xinyu Gao, Jianing Wang, Li Wang, Zheng Li, Shanqing Guo
+
+**ICLR 2027 (Cycle 1)** · LLM Defense Conflicts
+
+[**Paper**](https://arxiv.org/abs/2605.14514)
+- Measuring, explaining, and mitigating conflicts between sequentially deployed LLM defenses.
+</div>
+</div>
+
 ## 2026
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2026 Findings</div><img src="{{ '/images/safepatch.png' | relative_url }}" alt="SafePatch method overview" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -116,21 +164,6 @@ Based in Qingdao, China. I am a Ph.D. student at the School of Cyber Science and
 - Safety patch for mitigating unsafe content in text-to-image generation models.
 </div>
 </div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src="{{ '/images/triagefuzz.png' | relative_url }}" alt="TriageFuzz method overview" width="100%" loading="lazy" decoding="async"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Not All Tokens Are Created Equal: Query-Efficient Jailbreak Fuzzing for LLMs](https://arxiv.org/abs/2603.23269)
-
-**Wenyu Chen**\*, **Xiangtao Meng**\*, Chuanchao Zang, Li Wang, Xinyu Gao, Jianing Wang, Peng Zhan, Zheng Li, Shanqing Guo
-
-**arXiv**
-
-[**Paper**](https://arxiv.org/abs/2603.23269)
-- Not All Tokens Are Created Equal
-</div>
-</div>
-
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src="{{ '/images/pda.png' | relative_url }}" alt="Post-hoc distribution alignment method overview" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -160,20 +193,6 @@ Xinyu Gao, Wenyu Chen, **Xiangtao Meng**, Li Wang, Chuanchao Zang, Jianing Wang,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src="https://arxiv.org/html/2605.14514v1/method.png" alt="ConflictEval evaluation framework" width="100%" loading="lazy" decoding="async"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models](https://arxiv.org/abs/2605.14514)
-
-**Xiangtao Meng**, Wenyu Chen, Chuanchao Zang, Xinyu Gao, Jianing Wang, Li Wang, Zheng Li, Shanqing Guo
-
-**arXiv** · LLM Defense Conflicts
-
-[**Paper**](https://arxiv.org/abs/2605.14514)
-- Measuring, explaining, and mitigating conflicts between sequentially deployed LLM defenses.
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src="https://arxiv.org/html/2609.00523v1/indirect.png" alt="PipePoison indirect memory poisoning attack overview" width="100%" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -185,20 +204,6 @@ Chuanchao Zang, Jianing Wang, Wenyu Chen, **Xiangtao Meng**, Li Wang, Xinyu Gao,
 
 [**Paper**](https://arxiv.org/abs/2609.00523)
 - End-to-end optimization of indirect memory poisoning across agent memory stages.
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src="https://arxiv.org/html/2609.29697v1/weakness.png" alt="Initialization anchoring weakness in feedback-based agent planning" width="100%" loading="lazy" decoding="async"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Understanding and Exploiting Initialization Anchoring Weakness in Feedback-Based Agent Planning](https://arxiv.org/abs/2609.29697)
-
-Chuanchao Zang, Jianing Wang, Wenyu Chen, **Xiangtao Meng**, Li Wang, Xinyu Gao, Peng Zhan, Zheng Li, Shanqing Guo
-
-**arXiv** · InitAnchor · Agent Planning Security
-
-[**Paper**](https://arxiv.org/abs/2609.29697)
-- Analyzing early-round anchoring weaknesses in feedback-based agent planning.
 </div>
 </div>
 
@@ -227,6 +232,32 @@ Chuanchao Zang, Jianing Wang, Wenyu Chen, **Xiangtao Meng**, Li Wang, Xinyu Gao,
 
 [**Paper**](https://arxiv.org/abs/2608.30288)
 - A query-only attack that extracts knowledge exposed through tools used by LLM agents.
+</div>
+</div>
+
+<div class='paper-box'><div markdown="1">
+
+[ChronoPatch: Black-Box Energy-Latency Attacks on Vision-Language Models](https://arxiv.org/abs/2611.26117)
+
+Jiawei Xing, Li Wang, **Xiangtao Meng**, Chuanchao Zang, Rui Wen, Zheng Li
+
+**arXiv 2026** · Vision-Language Model Availability
+
+[**Paper**](https://arxiv.org/abs/2611.26117)
+- Studying latency and energy-consumption risks in vision-language models.
+</div>
+</div>
+
+<div class='paper-box'><div markdown="1">
+
+[SceneJail: Exploiting Video Scenario Context to Jailbreak Multimodal LLMs](https://arxiv.org/abs/2609.38899)
+
+Wenyu Chen, Li Wang, Chuanchao Zang, **Xiangtao Meng**, Xinyu Gao, Jianing Wang, Zheng Li, Shanqing Guo
+
+**arXiv 2026** · Video Multimodal LLM Safety
+
+[**Paper**](https://arxiv.org/abs/2609.38899)
+- Studying how video context affects the safety of multimodal LLMs.
 </div>
 </div>
 
