@@ -12,7 +12,7 @@ redirect_from:
 {% assign guo = "https://scholar.google.com/citations?user=zsoQa0cAAAAJ&hl=en" %}
 {% assign usenix = "https://www.usenix.org/conference/usenixsecurity27" %}
 <div class="intro">
-  <p>I am a Ph.D. student at Shandong University, advised by <a href="{{ guo | escape }}">Prof. Shanqing Guo</a> and <a href="https://www.ias.tsinghua.edu.cn/en/info/1059/1173.htm">Prof. Xiaoyun Wang</a> and co-advised by <a href="https://zhenglisec.github.io/">Prof. Zheng Li</a>.</p>
+  <p>I am a Ph.D. student at Shandong University, advised by <a href="{{ guo | escape }}">Prof. Shanqing Guo</a> and co-advised by <a href="https://zhenglisec.github.io/">Prof. Zheng Li</a>.</p>
   <p>I study <strong>AI security and safety</strong>, especially how LLM defenses interact and how feedback shapes agent planning. I also work on safe image generation and deepfake forensics.</p>
 </div>
 
