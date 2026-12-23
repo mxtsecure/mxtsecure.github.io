@@ -1,0 +1,54 @@
+<!-- Decide before the body is painted. Without JavaScript, only the 404 is visible. -->
+<style>
+  html:not(.home-open) .home-only,
+  html.home-open .not-found {
+    display: none !important;
+  }
+  .not-found {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    color: #5c6876;
+  }
+  .not-found h1 {
+    margin: 0 0 0.25rem;
+    font-size: 4rem;
+    font-weight: 500;
+  }
+</style>
+<script>
+  (() => {
+    const hour = 60 * 60 * 1000;
+    const day = 24 * hour;
+    const beijingOffset = 8 * hour;
+    const opens = 2 * hour;
+    const closes = 10 * hour;
+    const homeTitle = document.title;
+    let timer;
+
+    function update() {
+      const time = (Date.now() + beijingOffset) % day;
+      const open = time >= opens && time < closes;
+      const root = document.documentElement;
+      const wasOpen = root.classList.contains('home-open');
+      root.classList.toggle('home-open', open);
+      document.title = open ? homeTitle : '404 · Page not found';
+
+      // Restore a bookmarked section if the tab stayed open overnight.
+      if (open && !wasOpen && location.hash) {
+        document.getElementById(location.hash.slice(1))?.scrollIntoView();
+      }
+
+      const next = open ? closes : (time < opens ? opens : day + opens);
+      clearTimeout(timer);
+      timer = setTimeout(update, next - time);
+    }
+
+    update();
+    window.addEventListener('pageshow', update);
+    window.addEventListener('focus', update);
+    document.addEventListener('visibilitychange', update);
+  })();
+</script>

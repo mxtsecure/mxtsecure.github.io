@@ -7,20 +7,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% include seo.html %}
     <meta name="description" content="{{ page.excerpt | escape }}">
+    {% include home-hours.html %}
     <link rel="icon" href="{{ '/images/favicon-32x32.png' | relative_url }}">
     <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
   </head>
   <body id="about-me">
-    <header>
+    <div class="not-found" role="main">
+      <h1>404</h1>
+      <p>Page not found</p>
+    </div>
+    <header class="home-only">
       <nav class="container" aria-label="Main">
         {% for link in site.data.navigation.main %}
         <a href="{{ link.url | remove_first: '/' }}">{% if link.title == 'Academic Services' %}<span>Academic </span>Services{% else %}{{ link.title }}{% endif %}</a>
         {% endfor %}
       </nav>
     </header>
-    <main class="container">
+    <main class="container home-only">
       {% assign author = site.author %}
       <aside class="profile" aria-label="Profile" itemscope itemtype="https://schema.org/Person">
         <img class="portrait" src="{{ author.avatar | relative_url }}" alt="{{ author.name }}" itemprop="image" width="148" height="148">
